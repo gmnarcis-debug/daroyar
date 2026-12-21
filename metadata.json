@@ -1,0 +1,6 @@
+{
+  "name": "دارویار",
+  "description": "مدیریت دارو و یادآور نسخه برای سالمندان و خانواده با تقویم شمسی، حالت ساده درشت و دفترچه سلامت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

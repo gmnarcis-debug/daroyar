@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">دارویار</string>
+    <string name="app_tagline">همراه مطمئن داروهای سالمندان و خانواده</string>
+    <string name="medical_disclaimer">این برنامه جای پزشک یا داروساز را نمی‌گیرد. برای تغییر دوز یا قطع دارو با پزشک خود مشورت کنید.</string>
+    <string name="exit_double_back_hint">برای خروج، دوباره دکمه بازگشت را بزنید</string>
+    <string name="notification_channel_name">یادآور مصرف دارو</string>
+    <string name="notification_channel_desc">اعلان‌های دقیق زمان مصرف داروهای ثبت‌شده</string>
+    <string name="notification_channel_family_name">پیگیری خانواده</string>
+    <string name="notification_channel_family_desc">یادآوری‌های مهم برای اطلاع به خانواده</string>
+</resources>

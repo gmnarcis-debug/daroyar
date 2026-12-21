@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg">#FF086457</color>
+    <color name="emerald_primary">#FF0B6E5E</color>
+    <color name="emerald_dark">#FF04685C</color>
+    <color name="amber_accent">#FFD97706</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
