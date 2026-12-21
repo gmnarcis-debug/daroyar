@@ -22,7 +22,7 @@ import kotlinx.coroutines.withTimeout
 /** One-time (non-consumable) purchase through Cafe Bazaar. */
 object BillingConstants {
     const val VIP_PRODUCT_ID = "red.line.daro_pro"
-    const val RSA_PUBLIC_KEY = "MIHNMA0GCSqGSIb3DQEBAQUAA4G7ADCBtwKBrwD2OCmSjYpGjgaJnvOs0DtHHuaL9YPB3JkSCNsR2iTOgSomTECMS0PdXrIZNGJZ1RIjnjfblRnCsqxoMrnG7typ26DA0YMruaVySE0bgobmc+k8O8kaJMZCosZDultwFPcSzucVkbQ4KQJDHmwtNEmIVnyq4CCllp05jijJckDhgWYqoH0afXvlZbAGq+iOLGW/icutUgPlQW5j7GwwbHKTxHHBSBg+bvvC5do70rUCAwEAAQ=="
+    const val RSA_PUBLIC_KEY = "MIHNMA0GCSqGSIb3DQEBAQUAA4G7ADCBtwKBrwCVQMr995hRWF/3N+zLMEzovXwfvLhAbcCrXuigJYIfdMZrGLKQSJ6wIRViLoy9SwI9Rp5qElXJwf5yixN9zU/TBtISfTYUlZnq2yUfiDXNn4KD77Zh5S2sp8F3fN8ybIiotMxOcyCcogXdfToK0qUWmWtTxslLDMtqpvYdcLcC5ZsiCS/MGi6+hvYx+y9RvGRIxciY/tX7Vy0qRCknHzpSStpoXccbzLRVpgU4da8CAwEAAQ=="
     const val BAZAAR_PACKAGE_NAME = "com.farsitel.bazaar"
     const val BAZAAR_APP_URL = "bazaar://details?id=red.line.daro"
     const val BAZAAR_WEB_URL = "https://cafebazaar.ir/app/red.line.daro"
