@@ -162,7 +162,7 @@ fun SplashScreen(onFinished: () -> Unit) {
 
                     Image(
                         painter = painterResource(id = R.drawable.img_splash_hero),
-                        contentDescription = "دارویار",
+                        contentDescription = "سروقت",
                         contentScale = ContentScale.Crop,
                         modifier = Modifier
                             .size(230.dp)
@@ -174,7 +174,7 @@ fun SplashScreen(onFinished: () -> Unit) {
                 Spacer(Modifier.height(28.dp))
 
                 Text(
-                    text = "دارویار",
+                    text = "سروقت",
                     style = MaterialTheme.typography.displayLarge.copy(fontSize = 42.sp),
                     color = PureWhite,
                     fontWeight = FontWeight.Bold,

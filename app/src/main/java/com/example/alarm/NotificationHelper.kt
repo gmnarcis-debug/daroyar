@@ -100,6 +100,10 @@ object NotificationHelper {
         }
     }
 
+    fun notificationIdFor(medicineId: Long, scheduledAt: Long): Int =
+        kotlin.math.abs(((medicineId * 31_337L) xor (scheduledAt / 60_000L)).toInt())
+            .let { if (it == 0) 1001 else it }
+
     fun showMedicationNotification(
         context: Context,
         medicineId: Long,
@@ -115,9 +119,7 @@ object NotificationHelper {
         if (!areNotificationsAllowed(context)) return
 
         createChannels(context)
-        val notificationId = kotlin.math.abs(
-            ((medicineId * 31_337L) xor (scheduledAt / 60_000L)).toInt()
-        ).let { if (it == 0) 1001 else it }
+        val notificationId = notificationIdFor(medicineId, scheduledAt)
 
         val openIntent = Intent(context, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP
@@ -200,7 +202,10 @@ object NotificationHelper {
             builder.setVibrate(longArrayOf(0))
         }
 
-        NotificationManagerCompat.from(context).notify(notificationId, builder.build())
+        val notification = builder.build()
+        // Keep ringing until the user opens the notification shade or answers.
+        if (soundEnabled) notification.flags = notification.flags or android.app.Notification.FLAG_INSISTENT
+        NotificationManagerCompat.from(context).notify(notificationId, notification)
     }
 
     /** Android 8+ ignores per-notification vibration, so a separate channel is needed. */

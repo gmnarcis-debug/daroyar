@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">دارویار</string>
+    <string name="app_name">سروقت</string>
     <string name="app_tagline">همراه مطمئن داروهای سالمندان و خانواده</string>
     <string name="medical_disclaimer">این برنامه جای پزشک یا داروساز را نمی‌گیرد. برای تغییر دوز یا قطع دارو با پزشک خود مشورت کنید.</string>
     <string name="exit_double_back_hint">برای خروج، دوباره دکمه بازگشت را بزنید</string>

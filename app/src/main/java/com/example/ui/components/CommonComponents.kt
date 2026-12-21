@@ -150,7 +150,7 @@ fun VipHouseBanner(
             }
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = "نسخه ویژه دارویار را فعال کنید",
+                    text = "نسخه ویژه سروقت را فعال کنید",
                     style = MaterialTheme.typography.titleSmall,
                     color = OnAmberContainer,
                     fontWeight = FontWeight.Bold

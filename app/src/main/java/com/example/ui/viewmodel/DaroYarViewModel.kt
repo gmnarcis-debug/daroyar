@@ -5,6 +5,7 @@ import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.DaroYarApp
+import com.example.alarm.NotificationHelper
 import com.example.alarm.ReminderScheduler
 import com.example.billing.BillingResult
 import com.example.data.local.*
@@ -417,6 +418,7 @@ class DaroYarViewModel(application: Application) : AndroidViewModel(application)
                 note = note,
                 revisionReason = if (manual) "ثبت دستی" else "ثبت مصرف از برنامه"
             )
+            NotificationHelper.cancelNotification(app, NotificationHelper.notificationIdFor(medicineId, scheduledAt))
             emitMessage("مصرف دارو ثبت شد ✓")
         }
     }
@@ -464,6 +466,9 @@ class DaroYarViewModel(application: Application) : AndroidViewModel(application)
                 originalScheduledAt = dose.scheduledAtMillis,
                 nextAttempt = 2,
                 delayMinutes = minutes
+            )
+            NotificationHelper.cancelNotification(
+                app, NotificationHelper.notificationIdFor(dose.medicineWithTimes.medicine.id, dose.scheduledAtMillis)
             )
             emitMessage("${minutes.toPersianDigits()} دقیقه دیگر دوباره یادآوری می‌شود.")
         }
@@ -611,7 +616,7 @@ class DaroYarViewModel(application: Application) : AndroidViewModel(application)
         val missed = state.todayDoses.filter { it.status != "TAKEN" }
 
         val sb = StringBuilder()
-        sb.appendLine("گزارش دارویی دارویار — $name")
+        sb.appendLine("گزارش دارویی سروقت — $name")
         sb.appendLine("تاریخ: $dateStr")
         sb.appendLine("وضعیت امروز: ${state.takenTodayCount.toPersianDigits()} از ${state.totalTodayCount.toPersianDigits()} نوبت مصرف شده")
         if (taken.isNotEmpty()) {

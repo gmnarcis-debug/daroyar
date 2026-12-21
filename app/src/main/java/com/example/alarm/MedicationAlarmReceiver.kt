@@ -94,6 +94,17 @@ class MedicationAlarmReceiver : BroadcastReceiver() {
                                 )
                                 // Recompute and register upcoming alarms via centralized ScheduleCalculator
                                 if (attempt == 1) {
+                                    // Automatic second reminder if the first one gets no answer.
+                                    // It is skipped above when the dose has been taken meanwhile.
+                                    if (!handled) ReminderScheduler.scheduleSnooze(
+                                        context = context,
+                                        medicineId = medicineId,
+                                        medicineName = medWithTimes.medicine.name,
+                                        doseText = doseText,
+                                        originalScheduledAt = scheduledAt,
+                                        nextAttempt = 2,
+                                        delayMinutes = settings.snoozeMinutes
+                                    )
                                     ReminderScheduler.scheduleMedicineAlarms(context, medWithTimes)
                                 }
                             }

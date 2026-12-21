@@ -79,7 +79,7 @@ fun AboutScreen(
                 ) {
                     Image(
                         painter = painterResource(id = R.drawable.ic_app_logo_art),
-                        contentDescription = "لوگوی دارویار",
+                        contentDescription = "لوگوی سروقت",
                         contentScale = ContentScale.Crop,
                         modifier = Modifier
                             .size(88.dp)
@@ -87,7 +87,7 @@ fun AboutScreen(
                     )
                     Spacer(Modifier.height(14.dp))
                     Text(
-                        text = "دارویار",
+                        text = "سروقت",
                         style = MaterialTheme.typography.headlineLarge,
                         color = MaterialTheme.colorScheme.primary,
                         fontWeight = FontWeight.Bold
@@ -99,7 +99,7 @@ fun AboutScreen(
                     )
                     Spacer(Modifier.height(14.dp))
                     Text(
-                        text = "دارویار همراه مهربان و مطمئن شما و عزیزانتان برای مدیریت روزانه داروهاست. با این برنامه دیگر نگران فراموشی نوبت مصرف قرص‌ها، شربت‌ها و مراقبت‌های درمانی سالمندان عزیزتان نخواهید بود.\n\nما دارویار را با هدف ایجاد آرامش خاطر برای خانواده‌ها و تجربه‌ای بسیار ساده و خوانا برای سالمندان گرامی طراحی کرده‌ایم؛ تمام امکانات اصلی با تقویم هجری شمسی، اعداد فارسی و بدون نیاز به اینترنت در دسترس شما هستند.",
+                        text = "سروقت همراه مهربان و مطمئن شما و عزیزانتان برای مدیریت روزانه داروهاست. با این برنامه دیگر نگران فراموشی نوبت مصرف قرص‌ها، شربت‌ها و مراقبت‌های درمانی سالمندان عزیزتان نخواهید بود.\n\nما سروقت را با هدف ایجاد آرامش خاطر برای خانواده‌ها و تجربه‌ای بسیار ساده و خوانا برای سالمندان گرامی طراحی کرده‌ایم؛ تمام امکانات اصلی با تقویم هجری شمسی، اعداد فارسی و بدون نیاز به اینترنت در دسترس شما هستند.",
                         style = MaterialTheme.typography.bodyLarge,
                         lineHeight = 28.sp,
                         color = MaterialTheme.colorScheme.onSurface,
@@ -167,7 +167,7 @@ fun AboutScreen(
                     onClick = {
                         val emailIntent = Intent(Intent.ACTION_SENDTO).apply {
                             data = Uri.parse("mailto:$hiddenSupportAddress")
-                            putExtra(Intent.EXTRA_SUBJECT, "پشتیبانی برنامه دارویار")
+                            putExtra(Intent.EXTRA_SUBJECT, "پشتیبانی برنامه سروقت")
                         }
                         try {
                             context.startActivity(Intent.createChooser(emailIntent, "ارسال پیام به پشتیبانی"))
