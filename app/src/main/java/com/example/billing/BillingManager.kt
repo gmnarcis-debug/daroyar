@@ -27,7 +27,7 @@ object BillingConstants {
     const val BAZAAR_APP_URL = "bazaar://details?id=red.line.daro"
     const val BAZAAR_WEB_URL = "https://cafebazaar.ir/app/red.line.daro"
     /** Shown only until the real price is received from Bazaar. */
-    const val PRICE_DISPLAY = "۶۹٫۰۰۰ تومان"
+    const val PRICE_DISPLAY = "70٫۰۰۰ تومان"
 }
 
 sealed interface BillingResult {
